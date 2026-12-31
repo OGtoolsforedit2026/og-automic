@@ -1,0 +1,22 @@
+{
+ "rx-win": {
+  "file": "files/tools/rx-win-1.zip",
+  "sha256": "c97ce797d462367c637c2353d5d5284fbf73ee6ea9af93f7b67dcd8d33a67be6",
+  "size": 23558596
+ },
+ "voice-mac-arm64": {
+  "file": "files/tools/voice-mac-arm64-1.zip",
+  "sha256": "2d4eebc1929b854aae1d8ec3a7643c99588643f69de172cae1008657e602c8b9",
+  "size": 21622987
+ },
+ "voice-mac-x64": {
+  "file": "files/tools/voice-mac-x64-1.zip",
+  "sha256": "6bc5d278d5ee20580a844eeee6c6b7ec7f793e83650be5a58998a3108fcc519f",
+  "size": 22809591
+ },
+ "voice-win": {
+  "file": "files/tools/voice-win-1.zip",
+  "sha256": "0c3a1f50181f12854206f12b31a6c2ff5efc40bf951f187a344bf3f479374882",
+  "size": 20414006
+ }
+}
